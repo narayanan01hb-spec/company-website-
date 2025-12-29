@@ -31863,3 +31863,43 @@ footer [class*=col-] .widget+.widget {
   initial-value: "";
   inherits: false;
 }
+
+/* Global touch highlight removal - applies to ALL interactive elements */
+* {
+  -webkit-tap-highlight-color: transparent !important;
+  -webkit-touch-callout: none;
+}
+
+/* All links and buttons - remove tap highlight */
+a, button {
+  -webkit-tap-highlight-color: transparent !important;
+  outline: none;
+}
+
+/* Footer specific link styling */
+footer a,
+footer a:link,
+footer a:visited {
+  color: #cacaca !important;
+  text-decoration: none !important;
+  outline: none;
+}
+
+footer a:hover,
+footer a:focus,
+footer a:active {
+  color: #3f78e0 !important;
+}
+
+/* Header specific link styling */
+header a,
+header a:link,
+header a:visited {
+  outline: none;
+}
+
+header a:hover,
+header a:focus,
+header a:active {
+  color: #3f78e0 !important;
+}
