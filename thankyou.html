@@ -63,8 +63,7 @@
     }
 
     /* Force link color and remove focus outlines that can appear after touch */
-    a, .nav a, .site-footer a, .contact-btn {
-      color: #0f172a !important;
+    a, .contact-btn {
       background: transparent !important;
       outline: none !important;
       box-shadow: none !important;
@@ -72,7 +71,7 @@
     }
 
     /* Also clear any :active/:focus visual changes (some browsers still apply styles) */
-    a:active, a:focus, .nav a:active, .nav a:focus, .contact-btn:active, .contact-btn:focus {
+    a:active, a:focus, .contact-btn:active, .contact-btn:focus {
       color: #0f172a !important;
       background: transparent !important;
       outline: none !important;
@@ -143,9 +142,13 @@
 
     .nav a {
       text-decoration: none;
-      color: #0f172a;
+      color: #000000 !important;
       font-size: 15px;
       font-weight: 600;
+    }
+
+    .nav a:hover, .nav a:focus, .nav a:active {
+      color: #3f78e0 !important;
     }
 
     .contact-btn {
@@ -250,6 +253,7 @@
     .site-footer {
       background: #1f262c;
       padding: 70px 60px;
+      font-family: Manrope, ui-sans-serif, system-ui, sans-serif !important;
     }
 
     /* ✅ FIX: Footer headings color */
